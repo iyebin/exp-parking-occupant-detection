@@ -25,7 +25,7 @@ import time
 
 import cv2
 
-from common import RECORD_DIR, append_csv, open_camera, parse_res
+from inference_test.day1.webcamTest1.common import RECORD_DIR, append_csv, open_camera, parse_res
 
 
 def main():
@@ -66,7 +66,7 @@ def main():
     th = threading.Thread(target=write_loop, daemon=True)
     view = None
     if a.preview:
-        from viewer import WebView
+        from inference_test.day1.webcamTest1.viewer import WebView
         view = WebView(a.port, a.view_fps, guides=True)
         label = {"text": f"READY  {a.name}  - press Enter in the terminal to record", "col": (0, 255, 0)}
         waiting = threading.Event()

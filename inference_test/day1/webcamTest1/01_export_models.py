@@ -11,7 +11,7 @@ import argparse
 import shutil
 from pathlib import Path
 
-from common import (E2E_FORMATS, FORMATS, MODELS, MODELS_DIR, RESULTS_DIR, SIZES, model_path,
+from inference_test.day1.webcamTest1.common import (E2E_FORMATS, FORMATS, MODELS, MODELS_DIR, RESULTS_DIR, SIZES, model_path,
                     path_size_mb, save_sysinfo, write_csv)
 
 

@@ -10,8 +10,8 @@ Then open http://<pi-ip>:8000 (or http://localhost:8000 through VS Code Ports).
 import argparse
 import time
 
-from common import open_camera, parse_res
-from viewer import WebView
+from inference_test.day1.webcamTest1.common import open_camera, parse_res
+from inference_test.day1.webcamTest1.viewer import WebView
 
 
 def main():

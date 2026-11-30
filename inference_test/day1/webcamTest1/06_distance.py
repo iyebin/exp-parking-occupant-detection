@@ -20,7 +20,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-from common import (FORMATS, MODELS, RECORD_DIR, RESULTS_DIR, SIZES, config_id, iter_configs,
+from inference_test.day1.webcamTest1.common import (FORMATS, MODELS, RECORD_DIR, RESULTS_DIR, SIZES, config_id, iter_configs,
                     load_model, person_boxes, predict, write_csv)
 
 PAT = re.compile(r"S2_d(?P<d>[0-9.]+)_(?P<pos>[A-Za-z]+)")

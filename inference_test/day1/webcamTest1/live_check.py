@@ -22,7 +22,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import cv2
 import numpy as np
 
-from common import (RESULTS_DIR, ensure_alone, load_model, model_path, open_camera,
+from inference_test.day1.webcamTest1.common import (RESULTS_DIR, ensure_alone, load_model, model_path, open_camera,
                     person_boxes, predict)
 
 _latest = {"jpg": None}

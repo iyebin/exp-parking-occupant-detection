@@ -14,7 +14,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from common import RESULTS_DIR
+from inference_test.day1.webcamTest1.common import RESULTS_DIR
 
 
 def read(name):

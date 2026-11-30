@@ -18,7 +18,7 @@ import cv2
 import numpy as np
 import psutil
 
-from common import (ensure_alone, FORMATS, MODELS, RECORD_DIR, RESULTS_DIR, SIZES, append_csv, arm_mhz,
+from inference_test.day1.webcamTest1.common import (ensure_alone, FORMATS, MODELS, RECORD_DIR, RESULTS_DIR, SIZES, append_csv, arm_mhz,
                     config_id, decode_throttled, iter_configs, load_model, person_boxes, predict,
                     run_id, save_sysinfo, stats, temp_c, throttled, wait_cool)
 
