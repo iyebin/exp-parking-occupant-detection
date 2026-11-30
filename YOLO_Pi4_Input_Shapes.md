@@ -90,4 +90,7 @@ Raspberry Pi 4 CPU · 조건별 60초 · 전체 프레임 집계(TOTAL) · 해�
 | 1088 × 1088 | YOLO26n | 44 | 69.3 | 12.477 | 0 | 25 |
 | 1088 × 1088 | YOLOv8n | 36 | 66.79 | 9.861 | 5 | 15 |
 
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/ee0e575b-d48d-4298-aad8-da6558bcaed3" />
+
+
 자료: YOLO_INFERENCES_WIDE.md · YOLO_INFERENCES_V1.md
