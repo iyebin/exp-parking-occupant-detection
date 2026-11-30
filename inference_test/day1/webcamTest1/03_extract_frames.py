@@ -14,7 +14,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-from common import RECORD_DIR, ROOT
+from inference_test.day1.webcamTest1.common import RECORD_DIR, ROOT
 
 
 def main():

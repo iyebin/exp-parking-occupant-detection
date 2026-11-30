@@ -20,7 +20,7 @@ import time
 
 import numpy as np
 
-from common import (RESULTS_DIR, append_csv, load_model, open_camera, parse_res, predict, run_id, stats,
+from inference_test.day1.webcamTest1.common import (RESULTS_DIR, append_csv, load_model, open_camera, parse_res, predict, run_id, stats,
                     to_bgr)
 
 

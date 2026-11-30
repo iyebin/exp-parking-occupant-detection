@@ -14,7 +14,7 @@ import argparse
 import subprocess
 import time
 
-from common import (RESULTS_DIR, append_csv, open_camera, run_id, save_sysinfo,
+from inference_test.day1.webcamTest1.common import (RESULTS_DIR, append_csv, open_camera, run_id, save_sysinfo,
                     set_v4l2_controls, stats, to_bgr)
 
 

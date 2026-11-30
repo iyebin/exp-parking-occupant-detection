@@ -52,7 +52,7 @@ def check_picam():
     if not cams:
         return
     try:
-        from common import PiCamCapture
+        from inference_test.day1.webcamTest1.common import PiCamCapture
         cap = PiCamCapture(1280, 720, 30)
         ok, frame = False, None
         for _ in range(10):

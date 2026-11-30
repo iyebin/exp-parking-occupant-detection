@@ -17,7 +17,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-from common import (FORMATS, MODELS, RESULTS_DIR, ROOT, SIZES, config_id, iter_configs,
+from inference_test.day1.webcamTest1.common import (FORMATS, MODELS, RESULTS_DIR, ROOT, SIZES, config_id, iter_configs,
                     load_model, person_boxes, predict, run_id, write_csv)
 
 
