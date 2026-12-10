@@ -1,0 +1,26 @@
+{
+  "session": "1202_test2",
+  "host": "rpi-syw3480",
+  "camera_model": "imx708_wide_noir",
+  "tag": " 카메라 확대",
+  "started": "20261202_152344",
+  "video": "video_20261202_152344.mp4",
+  "video_size": [
+    1280,
+    960
+  ],
+  "fps": 30,
+  "photo_size": [
+    1280,
+    960
+  ],
+  "hflip": false,
+  "vflip": false,
+  "exposure_us": "auto",
+  "gain": "auto",
+  "sensor": "{'bit_depth': 10, 'output_size': (1536, 864)}",
+  "photos": [],
+  "video_writer": "pyav-mp4",
+  "duration_s": 221.41,
+  "photo_count": 0
+}
