@@ -1,0 +1,27 @@
+﻿사용할 검증셋: validation_168 (아이오닉70/코나70/웹20/실차8)
+
+1. 이 ZIP을 best.onnx와 두 INT8 ONNX 모델이 있는 폴더에 압축 해제하세요.
+   validate_onnx.py와 validation_168 폴더가 모델들과 같은 위치에 있어야 합니다.
+2. 설치: python -m pip install numpy opencv-python onnxruntime
+3. 실행: python validate_onnx.py
+4. 결과: validation_results/comparison.csv (모델별 전체/실차 정확도),
+   모델명_per_image.csv (이미지별 TP/FP/FN), settings.json (평가 조건).
+
+평가: 세 모델에 동일한 168장과 전처리 적용. 입력 1x3x192x640.
+현재 모델의 end-to-end 출력 [1,N,6] (xyxy, score, class) 전용. 추가 NMS 없음.
+AP50와 mAP50-95는 score >= 0.001 예측으로 계산하고,
+Precision/Recall/TP/FP/FN은 confidence 0.25, IoU 0.5에서 계산.
+실제 사용할 confidence가 다르면 세 모델 공통으로 --conf 0.125 등의 옵션 사용.
+AP는 101점 보간 PR 곡선의 사다리꼴 적분을 사용한 경량 비교 지표.
+COCO의 crowd/area/maxDet별 평가를 모두 구현한 공식 평가기는 아님.
+이 스크립트로 세 모델끼리 비교하고 다른 도구의 과거 숫자와 직접 섞지 마세요.
+
+기존 Drive validation_manifest.json의 이미지 해시와 일치하는 원본 168장.
+초기 calibration 529장과 완전히 같은 이미지 바이트 중복은 0장.
+근접 프레임/같은 촬영 세션까지 분리되었다는 보장은 아님.
+실차8장 결과만으로 새 환경 일반화 성능을 확정하지 마세요.
+학습 미사용 여부는 해당 PT의 실제 학습 분할 기록으로 확인해야 합니다.
+이 데이터는 평가용으로 유지하고 calibration/학습에 넣지 마세요.
+
+정확도 비교 후 실차 test100을 최종 확인용으로 사용하고,
+최종 배포 장치인 라즈베리파이에서 속도는 bench_pi.py로 별도 측정하세요.
