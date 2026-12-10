@@ -1,0 +1,7 @@
+# Relative paths work after extraction; specify this file with data=.
+# val intentionally points to calibration images, not the held-out evaluation set.
+train: images
+val: images
+nc: 1
+names:
+  0: person
